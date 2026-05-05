@@ -1,0 +1,6 @@
+@ChessSimulator_HostAddress = http://localhost:5274
+
+GET {{ChessSimulator_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

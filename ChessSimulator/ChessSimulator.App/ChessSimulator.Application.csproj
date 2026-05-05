@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ChessSimulator.Domain\ChessSimulator.Domain.csproj" />
+    <ProjectReference Include="..\ChessSimulator.Infrastructure\ChessSimulator.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>

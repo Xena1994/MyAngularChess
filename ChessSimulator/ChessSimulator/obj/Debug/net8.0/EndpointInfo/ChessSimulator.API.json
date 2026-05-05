@@ -1,0 +1,211 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "ChessSimulator.API",
+    "version": "1.0"
+  },
+  "paths": {
+    "/chess/Chess/state": {
+      "get": {
+        "tags": [
+          "Chess"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/GameStateDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GameStateDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GameStateDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/chess/Chess/move": {
+      "post": {
+        "tags": [
+          "Chess"
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MoveRequest"
+              }
+            },
+            "text/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MoveRequest"
+              }
+            },
+            "application/*+json": {
+              "schema": {
+                "$ref": "#/components/schemas/MoveRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    },
+    "/chess/Chess/reset": {
+      "post": {
+        "tags": [
+          "Chess"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "$ref": "#/components/schemas/GameStateDto"
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GameStateDto"
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GameStateDto"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "GameStateDto": {
+        "type": "object",
+        "properties": {
+          "currentTurn": {
+            "type": "string",
+            "nullable": true
+          },
+          "pieces": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/PieceDto"
+            },
+            "nullable": true
+          },
+          "gameOver": {
+            "type": "boolean"
+          },
+          "winner": {
+            "type": "string",
+            "nullable": true
+          },
+          "message": {
+            "type": "string",
+            "nullable": true
+          },
+          "whitePoints": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "blackPoints": {
+            "type": "integer",
+            "format": "int32"
+          }
+        },
+        "additionalProperties": false
+      },
+      "MoveRequest": {
+        "type": "object",
+        "properties": {
+          "fromFile": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "fromRank": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "toFile": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "toRank": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "playerColor": {
+            "type": "string",
+            "nullable": true
+          },
+          "pieceId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "capturedPieceId": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "promoteTo": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "PieceDto": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "type": {
+            "type": "string",
+            "nullable": true
+          },
+          "color": {
+            "type": "string",
+            "nullable": true
+          },
+          "file": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "rank": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "svg": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

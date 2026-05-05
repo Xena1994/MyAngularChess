@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nowy Profil",
+    "Projects": [
+      {
+        "Path": "ChessSimulator\\ChessSimulator.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\..\\..\\Desktop\\chessAngular\\chessFront\\",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "ContainingType": "ChessSimulator.Api.Controllers.ChessController",
+    "Method": "PostMove",
+    "RelativePath": "chess/Chess/move",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "ChessSimulator.Application.DTOs.MoveRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "ChessSimulator.Api.Controllers.ChessController",
+    "Method": "Reset",
+    "RelativePath": "chess/Chess/reset",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "ChessSimulator.Application.DTOs.GameStateDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "ChessSimulator.Api.Controllers.ChessController",
+    "Method": "GetState",
+    "RelativePath": "chess/Chess/state",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "ChessSimulator.Application.DTOs.GameStateDto",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

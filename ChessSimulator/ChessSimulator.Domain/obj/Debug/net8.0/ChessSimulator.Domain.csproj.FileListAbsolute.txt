@@ -1,0 +1,11 @@
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Domain\bin\Debug\net8.0\ChessSimulator.Domain.deps.json
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Domain\bin\Debug\net8.0\ChessSimulator.Domain.dll
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Domain\bin\Debug\net8.0\ChessSimulator.Domain.pdb
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Domain\obj\Debug\net8.0\ChessSimulator.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Domain\obj\Debug\net8.0\ChessSimulator.Domain.AssemblyInfoInputs.cache
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Domain\obj\Debug\net8.0\ChessSimulator.Domain.AssemblyInfo.cs
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Domain\obj\Debug\net8.0\ChessSimulator.Domain.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Domain\obj\Debug\net8.0\ChessSimulator.Domain.dll
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Domain\obj\Debug\net8.0\refint\ChessSimulator.Domain.dll
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Domain\obj\Debug\net8.0\ChessSimulator.Domain.pdb
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Domain\obj\Debug\net8.0\ref\ChessSimulator.Domain.dll

@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ChessSimulator.Infrastructure/1.0.0": {
+        "dependencies": {
+          "ChessSimulator.Domain": "1.0.0"
+        },
+        "runtime": {
+          "ChessSimulator.Infrastructure.dll": {}
+        }
+      },
+      "ChessSimulator.Domain/1.0.0": {
+        "runtime": {
+          "ChessSimulator.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ChessSimulator.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ChessSimulator.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

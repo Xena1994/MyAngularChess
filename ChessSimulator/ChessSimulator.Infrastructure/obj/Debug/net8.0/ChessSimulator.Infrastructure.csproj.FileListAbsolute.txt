@@ -1,0 +1,15 @@
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Infrastructure\bin\Debug\net8.0\ChessSimulator.Infrastructure.deps.json
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Infrastructure\bin\Debug\net8.0\ChessSimulator.Infrastructure.dll
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Infrastructure\bin\Debug\net8.0\ChessSimulator.Infrastructure.pdb
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Infrastructure\bin\Debug\net8.0\ChessSimulator.Domain.dll
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Infrastructure\bin\Debug\net8.0\ChessSimulator.Domain.pdb
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Infrastructure\obj\Debug\net8.0\ChessSimulator.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Infrastructure\obj\Debug\net8.0\ChessSimulator.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Infrastructure\obj\Debug\net8.0\ChessSimulator.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Infrastructure\obj\Debug\net8.0\ChessSimulator.Infrastructure.AssemblyInfo.cs
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Infrastructure\obj\Debug\net8.0\ChessSimulator.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Infrastructure\obj\Debug\net8.0\ChessSim.6071C66B.Up2Date
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Infrastructure\obj\Debug\net8.0\ChessSimulator.Infrastructure.dll
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Infrastructure\obj\Debug\net8.0\refint\ChessSimulator.Infrastructure.dll
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Infrastructure\obj\Debug\net8.0\ChessSimulator.Infrastructure.pdb
+C:\Users\LENOVO\source\repos\ChessSimulator\ChessSimulator.Infrastructure\obj\Debug\net8.0\ref\ChessSimulator.Infrastructure.dll
